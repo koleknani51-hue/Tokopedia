@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: Tokopedia
+owner: koleknani51-hue
+package: .
